@@ -49,7 +49,18 @@ https://console.ng.bluemix.net/registration/
 * Use the command **save**
 * Use the command **reboot**
 
+### 3.5 Verify informations
+* If your setup is correct, your board will connect automatically to IBM Cloud after reset
+* Terminal will shows a message like this:
+> IBM Bluemix Application Started:
+> * Organization ID: xxxxxx
+> * Device Type: xxxxxxxx
+> * Device ID: xxxxxxxxxxx
+> * Device Token: xxxxxxxxxxxxxxxxxx
+* Verify this info
 
+### 3.6 Connecting Wiced Sense 2
+****
 
 * Verify the network connection
 * You can see the status using the command "nup" 
