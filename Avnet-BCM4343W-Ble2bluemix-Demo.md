@@ -2,7 +2,7 @@ Welcome to the BCM4343W_Ble2bluemix wiki!
 
 # 1.  Requirements:
 
-### ZentriOS account
+### ZentriOS Account
 https://dms.zentri.com/signup/
 
 ### ZentriOS SDK
@@ -14,7 +14,7 @@ http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.h
 ### IBM Bluemix Account
 https://console.ng.bluemix.net/registration/
 
-* Obs. I'm suposing that you have already setup a Bluemix Application and you know your device Credencials to this app.
+* Obs. I'm suposing that you have already setup a Bluemix Application and you know your device Credencials to this app. I will do another tutorial explaining how to do that soon.
 
 # 2. Download the application
 
@@ -38,6 +38,16 @@ https://console.ng.bluemix.net/registration/
 
 ## 3.2 Setting up IBM Connection
 ### Set your organization ID
+*Use the command **set bluemix.org_id** with your Organization ID provided by IBM in your application
+*This ID should be a combination of 6 chars including letters and numbers
+
+### 3.3 Set your device token
+*Use the command **set bluemix.device_token** with your Autentication Token provided by IBM in your application
+*This Token should be a combination of 18 chars including letters, numbers and symbols
+
+### 3.4 Save and reboot
+* Use the command **save**
+* Use the command **reboot**
 
 
 
