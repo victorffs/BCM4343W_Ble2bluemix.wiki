@@ -60,7 +60,6 @@ https://console.ng.bluemix.net/registration/
 * Verify this info
 
 ### 3.6 Connecting Wiced Sense 2
+*continue....
 ****
 
-* Verify the network connection
-* You can see the status using the command "nup" 
