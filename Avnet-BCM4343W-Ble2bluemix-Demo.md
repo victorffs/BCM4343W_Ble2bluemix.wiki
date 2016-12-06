@@ -31,7 +31,11 @@ http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.h
 * Use the command "nup -s" to scan all networks
 * Type the number # that matches your Network
 * Type the password for your Network
+* Use the command "save" to save your configurations
+* Reset using the reset button or the command "reboot"
 
+## 3.2 Setting up IBM Connection
+### Set your organization ID
 
 
 
