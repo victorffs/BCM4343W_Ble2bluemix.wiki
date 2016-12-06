@@ -24,15 +24,15 @@ http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.h
 # 3. Setting up Demo
 * Start a Serial communication with Tera Term or Putty
 * If this board have the factory configurations, go to step 3.1, else go to step 3.2
-* You can reset all the configurations using the comand "fac" and your MAC Adress as arg. Example: fac XX:XX:XX:XX:XX:XX
-* The command to show your MAC Adress is: get wlan.mac
+* You can reset all the configurations using the comand "fac" and your MAC Adress as arg. Example: **fac XX:XX:XX:XX:XX:XX**
+* The command to show your MAC Adress is: **get wlan.mac**
 
 ## 3.1 Setting up network
-* Use the command "nup -s" to scan all networks
+* Use the command **nup -s** to scan all networks
 * Type the number # that matches your Network
 * Type the password for your Network
-* Use the command "save" to save your configurations
-* Reset using the reset button or the command "reboot"
+* Use the command **save** to save your configurations
+* Reset using the reset button or the command **reboot**
 
 ## 3.2 Setting up IBM Connection
 ### Set your organization ID
