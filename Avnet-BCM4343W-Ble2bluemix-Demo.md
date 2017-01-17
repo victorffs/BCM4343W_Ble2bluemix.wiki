@@ -46,7 +46,7 @@ https://console.ng.bluemix.net/registration/
 *This Token should be a combination of 18 chars including letters, numbers and symbols
 
 ### 3.4 Save and reboot
-* Use the command **save**
+* Use the command save
 * Use the command **reboot**
 
 ### 3.5 Verify informations
@@ -60,6 +60,14 @@ https://console.ng.bluemix.net/registration/
 * Verify this info
 
 ### 3.6 Connecting Wiced Sense 2
+* After step 3.5 the BCM4343 will automaticaly start to scan for Wiced Sense 2 Kit.
+* Turn your Wiced Sense 2 Kit on
+* Your device will automaticaly appears in the terminal
+* Use the comand **set ble2cloud.sensor_bdaddr <BD_ADDR>** the <BD_ADDR> with the MAC Adress of your Wiced Sense 2 Kit.
+* Tip: This program scans for a BLE device in loop. It's easier you type the command in the notepad, copy and paste in the terminal ("right button" if you are using Tera Term).
+* The terminal will shows the message "Send PUBLISH frame" what means that you are receiving data on your Bluemix Application
+
+# 4. Working with IBM Bluemix
 *continue....
 ****
 
